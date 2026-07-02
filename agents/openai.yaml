@@ -1,0 +1,4 @@
+display_name: User Insight System
+short_description: 构建用户洞察模型，输出深色HTML Dashboard报告，含四级证据体系(S/A/B/C)与行动指南
+default_prompt: Use $user-insight-system-skill to build a self-contained dark SaaS dashboard HTML user insight report from comments, behavior, content feedback, and conversion data. Output must include next-action guide and [S][A][B][C] evidence level markings.
+allow_implicit_invocation: true
